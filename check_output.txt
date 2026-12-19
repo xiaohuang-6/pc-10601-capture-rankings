@@ -1,0 +1,9 @@
+s = 1/1000   X 0.306040016   Y 0.296827740   sign +1
+s = 1   X 0.277145492   Y 0.296671537   sign -1
+s = 1000   X 0.270467041   Y 0.268247398   sign +1
+m = 2   2 crossings and interleaved signs verified
+m = 3   4 crossings and interleaved signs verified
+m = 4   6 crossings and interleaved signs verified
+m = 5   8 crossings and interleaved signs verified
+m = 6   10 crossings and interleaved signs verified
+m = 7   12 crossings and interleaved signs verified

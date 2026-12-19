@@ -1,0 +1,9 @@
+# Work record
+
+I reviewed the question, the linked [defect tolerance review](https://arxiv.org/abs/2408.16663), [chloride vacancy study](https://arxiv.org/abs/2508.14513), [capture inference study](https://arxiv.org/abs/2609.21545), and the [IUPAC Marcus barrier](https://goldbook.iupac.org/terms/view/M03702). Searches for the problem number and “trap depth” in the issue titles returned no previous match. This is a limited check of project overlap.
+
+A preliminary numerical screen averaged instantaneous rates over a fluctuating coordinate. It did not evolve the charge-dependent geometry occupations and cannot establish the response to a change in relaxation speed. None of those outputs are evidence for the theorem.
+
+I derived stationary balances first for a reset model, checked a two-state example, and bounded the degree of the ordering polynomial using the general stationary tree formula. For a first sharpness check I split a rational function with prescribed positive zeros into two responses. The verifier uses interlacing nodes and poles for each response and adds a common offset so that each value at the negative nodes is positive. With delta = b = k1 = 1, choose k0 as the sum of q_i c_i divided termwise by h_i−1. This normalizes the empty probabilities. The verifier checks both stationary balances and all prescribed zero and intermediate signs with exact fractions. These finite checks allow unconstrained local capture rates.
+
+To impose a common Marcus relation as well, Section 5 instead proves a local inverse by monotonicity and splits nearby poles of a physical base response. That argument applies to arbitrary m and is independent of the finite checks. The two-basin numerical example in Section 4 uses a common Marcus relation and heterogeneous relaxation rates. Rational interval bounds check all three orderings.
